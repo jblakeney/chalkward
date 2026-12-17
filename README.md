@@ -31,6 +31,8 @@ Live on GitHub Pages at https://jblakeney.github.io/chalkward/ (repository `jbla
 
 Netlify or Cloudflare Pages work the same way: drag this folder in.
 
+When you change `css/site.css`, bump the `?v=` number on its link in every page, or browsers keep the old copy for up to 10 minutes.
+
 ## Keep the policy true
 
 The privacy policy describes the build as of 2026-12-17: Unity Authentication, Cloud Save, Analytics (consent rules
