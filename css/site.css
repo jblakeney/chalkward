@@ -202,7 +202,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--essence); outli
 }
 .feature p { margin: 0; color: var(--parchment); opacity: 0.9; }
 
-.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1.25rem; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; max-width: 54rem; margin: 0 auto; }
+@media (max-width: 600px) { .gallery { grid-template-columns: 1fr; max-width: 300px; } }
 .gallery figure { margin: 0; }
 .gallery img { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
 .gallery figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem; text-align: center; }
