@@ -43,6 +43,9 @@ body {
 
 main { flex: 1; }
 
+/* Keep every image at its own shape: the width/height attributes only reserve space. */
+img { max-width: 100%; height: auto; }
+
 a { color: var(--arcane); text-underline-offset: 0.18em; }
 a:hover { color: #fff; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--essence); outline-offset: 3px; border-radius: 4px; }
